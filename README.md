@@ -8,7 +8,7 @@ https://bstinordertraversal.pythonanywhere.com
 ## Anggota Kelompok
 * Abidzar Alghifari - 103012500243
 * Muhammad Rafiki Hannan - 103012500159
-* Arya Awal Ardiansyah - 103012500044
+* Arya Awal Ardiansyah - 103012500038
 
 ## Struktur File
 * `app.py` — Server Flask dan endpoint `/analyze`
